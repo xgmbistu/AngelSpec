@@ -97,3 +97,11 @@ nohup.out
 
 # Local cluster settings, copied from scripts/ops/cluster.env.example
 scripts/ops/cluster.env
+# wally-init: share project knowledge and SOP rules
+!/.wally/
+/.wally/local/
+/.wally/plans/**/token.json
+/.wally/plans/**/token.json.tmp.*
+/.wally/**/*.bk.*
+/.gitignore.bk.*
+*.bk.[0-9]*
