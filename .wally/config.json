@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No deploy entry point exists in the candidate files: the Makefile defines only install, install-dev, test, lint, format, docs, docs-serve and clean targets, and README.md documents pip install and training run.sh quickstarts rather than a deployment command.",
+      "No target deployment environment (host, cluster, service endpoint or release channel) is documented.",
+      "No credential or secret acquisition method for any target environment is documented.",
+      "No deployment verification or rollback procedure is documented, so verify and rollback are left empty."
+    ]
+  },
+  "it": {
+    "command": "pytest tests/ -v",
+    "guide": "",
+    "success_criteria": "The parity harness compare step prints PARITY_OK and exits 0 when ok = self_diff.mean() < args.tol and forward_diff.mean() < args.tol and probe_rel < 1e-2 (--tol default 0.05); otherwise it prints PARITY_FAILED and exits 1. The lint CI gate runs pre-commit run --all-files --show-diff-on-failure on push/PR to main.",
+    "readiness": "pending",
+    "gaps": [
+      "No dedicated IT target environment is documented: the parity harness requires a single 8-GPU node with vLLM and Mooncake and concrete --model / --out values, but the files supply only the placeholders $TARGET and $DIR.",
+      "No credential or token acquisition method for pulling target model weights or accessing any model registry is documented.",
+      "The test suite (pytest tests/ -v) has no explicitly documented acceptance criteria, and no aggregate IT gate combining tests, lint and parity checks is defined."
+    ]
+  }
+}

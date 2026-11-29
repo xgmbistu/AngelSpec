@@ -1,0 +1,1091 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T08:41:20Z",
+  "commitHash": "2a080b062668b8463afe62f6a5de0d679f590da9",
+  "branch": "chore/wally-init-20261129-c71349",
+  "mode": "full",
+  "pageCount": 38,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "externalRefPages": [
+    {
+      "path": "apis/index.md",
+      "reason": "wally-init SOP 专用目录，仅链接不改写"
+    },
+    {
+      "path": "apis/_template.md",
+      "reason": "wally-init SOP 专用模板，仅链接不改写"
+    },
+    {
+      "path": "devops/env.md",
+      "reason": "SOP 开发环境权威页，仅链接不改写"
+    },
+    {
+      "path": "devops/test-env-deploy.md",
+      "reason": "SOP 测试环境部署权威页，仅链接不改写"
+    },
+    {
+      "path": "integration_test/integration_test.md",
+      "reason": "SOP 集成测试权威页，仅链接不改写"
+    },
+    {
+      "path": "sqls/README.md",
+      "reason": "SOP 数据库文档权威页，仅链接不改写"
+    },
+    {
+      "path": "unittest/unittest.md",
+      "reason": "SOP 单元测试规范权威页，仅链接不改写"
+    }
+  ],
+  "thinPagesFilled": [
+    "overview/system-architecture.md",
+    "integrations/index.md"
+  ],
+  "pageOrder": [
+    "INDEX.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/training-core-engine.md",
+    "architecture/inference-engine.md",
+    "architecture/controller-orchestrator.md",
+    "architecture/data-pipeline.md",
+    "architecture/cli-and-config.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/mooncake.md",
+    "integrations/downstream/vllm.md",
+    "integrations/downstream/sglang.md",
+    "integrations/downstream/huggingface.md",
+    "integrations/downstream/ray.md",
+    "integrations/downstream/tracking.md",
+    "business/index.md",
+    "business/wf-training-loop.md",
+    "business/wf-hidden-state-generation.md",
+    "business/wf-online-eval.md",
+    "business/wf-offline-distillation.md",
+    "business/domain-models/index.md",
+    "business/domain-models/config-model.md",
+    "business/domain-models/inference-io.md",
+    "contracts/api-reference.md",
+    "contracts/api/cli-and-plugins.md",
+    "contracts/api/config-schema.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    ".github/workflows/lint.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".pre-commit-config.yaml": [
+      "operations/dev-and-test.md"
+    ],
+    "Makefile": [
+      "operations/dev-and-test.md"
+    ],
+    "angelspec/__init__.py": [
+      "architecture/training-core-engine.md",
+      "integrations/downstream/huggingface.md"
+    ],
+    "angelspec/config/eval_config.py": [
+      "business/domain-models/config-model.md",
+      "contracts/api/config-schema.md"
+    ],
+    "angelspec/config/inference_config.py": [
+      "integrations/downstream/vllm.md",
+      "integrations/downstream/sglang.md",
+      "business/domain-models/config-model.md",
+      "contracts/api/config-schema.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/config/mooncake_config.py": [
+      "integrations/index.md",
+      "integrations/downstream/mooncake.md",
+      "business/domain-models/config-model.md",
+      "contracts/api/config-schema.md",
+      "contracts/error-codes.md",
+      "contracts/configuration.md"
+    ],
+    "angelspec/config/train_config.py": [
+      "overview/system-architecture.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/cli-and-config.md",
+      "integrations/topology-and-mapping.md",
+      "business/wf-online-eval.md",
+      "business/domain-models/index.md",
+      "business/domain-models/config-model.md",
+      "contracts/api-reference.md",
+      "contracts/api/config-schema.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/config/utils.py": [
+      "integrations/downstream/huggingface.md"
+    ],
+    "angelspec/controller/eval.py": [
+      "business/index.md",
+      "business/wf-online-eval.md"
+    ],
+    "angelspec/controller/inference_manager.py": [
+      "overview/callchain-panorama.md",
+      "architecture/controller-orchestrator.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/tracking.md",
+      "business/wf-hidden-state-generation.md",
+      "business/domain-models/inference-io.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/controller/loop.py": [
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/controller-orchestrator.md",
+      "business/index.md",
+      "business/wf-training-loop.md",
+      "business/wf-online-eval.md",
+      "business/wf-offline-distillation.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/controller/online_eval.py": [
+      "overview/callchain-panorama.md",
+      "business/index.md",
+      "business/wf-online-eval.md"
+    ],
+    "angelspec/controller/setup.py": [
+      "overview/system-architecture.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/controller-orchestrator.md",
+      "integrations/index.md",
+      "integrations/downstream/ray.md",
+      "business/wf-training-loop.md"
+    ],
+    "angelspec/controller/training_controller.py": [
+      "overview/business-architecture.md",
+      "architecture/controller-orchestrator.md",
+      "integrations/topology-and-mapping.md",
+      "business/wf-training-loop.md",
+      "business/wf-hidden-state-generation.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/data/dataset.py": [
+      "overview/business-architecture.md",
+      "architecture/index.md",
+      "architecture/data-pipeline.md",
+      "integrations/downstream/huggingface.md",
+      "business/wf-offline-distillation.md"
+    ],
+    "angelspec/data/megatron_bin.py": [
+      "architecture/data-pipeline.md"
+    ],
+    "angelspec/data/offline.py": [
+      "architecture/data-pipeline.md",
+      "business/index.md",
+      "business/wf-offline-distillation.md",
+      "business/domain-models/index.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/data/parse.py": [
+      "architecture/data-pipeline.md"
+    ],
+    "angelspec/data/preprocessing.py": [
+      "architecture/data-pipeline.md"
+    ],
+    "angelspec/data/template.py": [
+      "overview/glossary.md",
+      "architecture/data-pipeline.md"
+    ],
+    "angelspec/inference/engine/base.py": [
+      "overview/glossary.md",
+      "architecture/inference-engine.md"
+    ],
+    "angelspec/inference/engine/eval_engine.py": [
+      "business/wf-online-eval.md"
+    ],
+    "angelspec/inference/engine/mooncake_hidden_states_connector.py": [
+      "architecture/inference-engine.md",
+      "integrations/downstream/mooncake.md",
+      "business/wf-hidden-state-generation.md"
+    ],
+    "angelspec/inference/engine/sgl_engine.py": [
+      "architecture/inference-engine.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/sglang.md",
+      "business/domain-models/inference-io.md",
+      "contracts/configuration.md"
+    ],
+    "angelspec/inference/engine/sgl_engine_decode.py": [
+      "integrations/downstream/sglang.md"
+    ],
+    "angelspec/inference/engine/vllm_engine.py": [
+      "architecture/inference-engine.md",
+      "integrations/downstream/vllm.md"
+    ],
+    "angelspec/inference/engine/vllm_runtime_patch.py": [
+      "architecture/inference-engine.md",
+      "integrations/downstream/vllm.md",
+      "contracts/api/cli-and-plugins.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/inference/factory.py": [
+      "overview/system-architecture.md",
+      "overview/business-architecture.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/inference-engine.md",
+      "integrations/index.md",
+      "integrations/downstream/vllm.md",
+      "integrations/downstream/sglang.md",
+      "business/wf-hidden-state-generation.md",
+      "contracts/error-codes.md"
+    ],
+    "angelspec/inference/online_dump.py": [
+      "business/wf-hidden-state-generation.md",
+      "business/wf-offline-distillation.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/models/draft/auto.py": [
+      "overview/glossary.md",
+      "architecture/index.md",
+      "architecture/training-core-engine.md",
+      "integrations/downstream/huggingface.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/models/draft/llama3_eagle.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "angelspec/models/draft/path_selector.py": [
+      "architecture/training-core-engine.md"
+    ],
+    "angelspec/models/ops/loss.py": [
+      "overview/glossary.md",
+      "architecture/training-core-engine.md"
+    ],
+    "angelspec/models/target/eagle3_target_model.py": [
+      "business/domain-models/index.md",
+      "business/domain-models/inference-io.md"
+    ],
+    "angelspec/offline_entry.py": [
+      "architecture/cli-and-config.md",
+      "business/wf-offline-distillation.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-plugins.md"
+    ],
+    "angelspec/ray/placement_group.py": [
+      "overview/system-architecture.md",
+      "architecture/controller-orchestrator.md",
+      "integrations/downstream/ray.md"
+    ],
+    "angelspec/ray/ray_actor.py": [
+      "integrations/downstream/ray.md"
+    ],
+    "angelspec/ray/train_group.py": [
+      "architecture/module-dep-matrix.md",
+      "architecture/controller-orchestrator.md",
+      "integrations/downstream/ray.md",
+      "business/wf-training-loop.md"
+    ],
+    "angelspec/train_entry.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/cli-and-config.md",
+      "business/index.md",
+      "contracts/api-reference.md"
+    ],
+    "angelspec/training/trainer.py": [
+      "architecture/module-dep-matrix.md",
+      "architecture/training-core-engine.md",
+      "business/wf-training-loop.md"
+    ],
+    "angelspec/training/trainer_actor.py": [
+      "architecture/training-core-engine.md",
+      "integrations/downstream/ray.md"
+    ],
+    "angelspec/transfer/mooncake/eagle_store.py": [
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/mooncake.md",
+      "business/domain-models/inference-io.md",
+      "contracts/error-codes.md"
+    ],
+    "angelspec/transfer/mooncake/helpers.py": [
+      "integrations/downstream/mooncake.md"
+    ],
+    "angelspec/transfer/mooncake/store.py": [
+      "integrations/index.md",
+      "integrations/downstream/mooncake.md",
+      "contracts/configuration.md"
+    ],
+    "angelspec/transfer/mooncake/utils.py": [
+      "overview/system-architecture.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "angelspec/utils/env.py": [
+      "architecture/index.md",
+      "architecture/cli-and-config.md",
+      "integrations/index.md",
+      "integrations/downstream/ray.md",
+      "contracts/configuration.md"
+    ],
+    "angelspec/utils/hf_config_registry.py": [
+      "integrations/downstream/huggingface.md"
+    ],
+    "angelspec/utils/logging.py": [
+      "integrations/downstream/tracking.md",
+      "contracts/configuration.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/utils/metrics.py": [
+      "integrations/downstream/tracking.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "angelspec/utils/swanlab.py": [
+      "integrations/downstream/tracking.md"
+    ],
+    "angelspec/utils/train_dump.py": [
+      "contracts/api/cli-and-plugins.md"
+    ],
+    "angelspec/utils/types.py": [
+      "business/domain-models/index.md",
+      "business/domain-models/inference-io.md"
+    ],
+    "angelspec/utils/wandb.py": [
+      "integrations/downstream/tracking.md"
+    ],
+    "configs/default.yaml": [
+      "integrations/downstream/sglang.md",
+      "integrations/downstream/tracking.md",
+      "business/domain-models/config-model.md",
+      "contracts/api/config-schema.md"
+    ],
+    "conftest.py": [
+      "operations/dev-and-test.md"
+    ],
+    "examples/qwen3-8b-dfly/run.sh": [
+      "architecture/cli-and-config.md",
+      "contracts/api-reference.md",
+      "contracts/api/config-schema.md",
+      "operations/dev-and-test.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "pyproject.toml": [
+      "integrations/downstream/vllm.md",
+      "integrations/downstream/huggingface.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-plugins.md",
+      "operations/dev-and-test.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "scripts/ops/cluster.env.example": [
+      "architecture/cli-and-config.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "scripts/ops/cluster.sh": [
+      "contracts/api/cli-and-plugins.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "tools/online_dump_bench.py": [
+      "contracts/api/cli-and-plugins.md"
+    ],
+    "tools/run_all_tests.sh": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "INDEX.md",
+      "sourcePaths": [],
+      "dependsOn": [],
+      "usedBy": []
+    },
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "angelspec/train_entry.py",
+        "angelspec/controller/setup.py",
+        "angelspec/inference/factory.py",
+        "angelspec/ray/placement_group.py",
+        "angelspec/config/train_config.py",
+        "angelspec/transfer/mooncake/utils.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "angelspec/controller/loop.py",
+        "angelspec/controller/training_controller.py",
+        "angelspec/inference/factory.py",
+        "angelspec/config/train_config.py",
+        "angelspec/data/dataset.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ]
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "angelspec/train_entry.py",
+        "angelspec/controller/loop.py",
+        "angelspec/controller/inference_manager.py",
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/controller/online_eval.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "angelspec/models/draft/auto.py",
+        "angelspec/config/train_config.py",
+        "angelspec/inference/engine/base.py",
+        "angelspec/data/template.py",
+        "angelspec/models/ops/loss.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "architecture/index.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "angelspec/train_entry.py",
+        "angelspec/controller/setup.py",
+        "angelspec/inference/factory.py",
+        "angelspec/models/draft/auto.py",
+        "angelspec/utils/env.py",
+        "angelspec/data/dataset.py",
+        "angelspec/transfer/mooncake/eagle_store.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "angelspec/controller/setup.py",
+        "angelspec/inference/factory.py",
+        "angelspec/training/trainer.py",
+        "angelspec/ray/train_group.py",
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/config/train_config.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "architecture/training-core-engine.md",
+      "sourcePaths": [
+        "angelspec/models/draft/auto.py",
+        "angelspec/training/trainer.py",
+        "angelspec/models/ops/loss.py",
+        "angelspec/models/draft/path_selector.py",
+        "angelspec/__init__.py",
+        "angelspec/training/trainer_actor.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/data-pipeline.md",
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "architecture/inference-engine.md",
+      "sourcePaths": [
+        "angelspec/inference/factory.py",
+        "angelspec/inference/engine/base.py",
+        "angelspec/inference/engine/vllm_engine.py",
+        "angelspec/inference/engine/sgl_engine.py",
+        "angelspec/inference/engine/vllm_runtime_patch.py",
+        "angelspec/inference/engine/mooncake_hidden_states_connector.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/callchain-panorama.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/vllm.md",
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "architecture/controller-orchestrator.md",
+      "sourcePaths": [
+        "angelspec/controller/loop.py",
+        "angelspec/controller/training_controller.py",
+        "angelspec/controller/inference_manager.py",
+        "angelspec/controller/setup.py",
+        "angelspec/ray/placement_group.py",
+        "angelspec/ray/train_group.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/callchain-panorama.md"
+      ],
+      "usedBy": [
+        "architecture/inference-engine.md",
+        "architecture/training-core-engine.md"
+      ]
+    },
+    {
+      "page": "architecture/data-pipeline.md",
+      "sourcePaths": [
+        "angelspec/data/dataset.py",
+        "angelspec/data/parse.py",
+        "angelspec/data/template.py",
+        "angelspec/data/offline.py",
+        "angelspec/data/preprocessing.py",
+        "angelspec/data/megatron_bin.py"
+      ],
+      "dependsOn": [
+        "architecture/controller-orchestrator.md",
+        "business/wf-offline-distillation.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/huggingface.md",
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "architecture/cli-and-config.md",
+      "sourcePaths": [
+        "angelspec/train_entry.py",
+        "angelspec/offline_entry.py",
+        "angelspec/config/train_config.py",
+        "angelspec/utils/env.py",
+        "examples/qwen3-8b-dfly/run.sh",
+        "scripts/ops/cluster.env.example"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "angelspec/inference/factory.py",
+        "angelspec/transfer/mooncake/store.py",
+        "angelspec/controller/setup.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/utils/env.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "angelspec/controller/inference_manager.py",
+        "angelspec/controller/training_controller.py",
+        "angelspec/inference/engine/sgl_engine.py",
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/config/train_config.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/mooncake.md",
+        "integrations/downstream/vllm.md",
+        "integrations/downstream/sglang.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/mooncake.md",
+      "sourcePaths": [
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/transfer/mooncake/store.py",
+        "angelspec/transfer/mooncake/helpers.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/inference/engine/mooncake_hidden_states_connector.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/vllm.md",
+      "sourcePaths": [
+        "angelspec/inference/engine/vllm_engine.py",
+        "angelspec/inference/factory.py",
+        "angelspec/inference/engine/vllm_runtime_patch.py",
+        "angelspec/config/inference_config.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/sglang.md",
+      "sourcePaths": [
+        "angelspec/inference/engine/sgl_engine.py",
+        "angelspec/inference/engine/sgl_engine_decode.py",
+        "angelspec/config/inference_config.py",
+        "angelspec/inference/factory.py",
+        "configs/default.yaml"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/huggingface.md",
+      "sourcePaths": [
+        "angelspec/config/utils.py",
+        "angelspec/models/draft/auto.py",
+        "angelspec/utils/hf_config_registry.py",
+        "angelspec/data/dataset.py",
+        "angelspec/__init__.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "business/domain-models/config-model.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/ray.md",
+      "sourcePaths": [
+        "angelspec/ray/ray_actor.py",
+        "angelspec/ray/placement_group.py",
+        "angelspec/ray/train_group.py",
+        "angelspec/utils/env.py",
+        "angelspec/training/trainer_actor.py",
+        "angelspec/controller/setup.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "architecture/controller-orchestrator.md"
+      ],
+      "usedBy": [
+        "architecture/inference-engine.md",
+        "architecture/training-core-engine.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/tracking.md",
+      "sourcePaths": [
+        "angelspec/utils/wandb.py",
+        "angelspec/utils/swanlab.py",
+        "angelspec/utils/metrics.py",
+        "angelspec/controller/inference_manager.py",
+        "configs/default.yaml",
+        "angelspec/utils/logging.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "operations/runbook-and-observability.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "angelspec/controller/loop.py",
+        "angelspec/controller/eval.py",
+        "angelspec/controller/online_eval.py",
+        "angelspec/train_entry.py",
+        "angelspec/data/offline.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "business/wf-training-loop.md",
+      "sourcePaths": [
+        "angelspec/controller/loop.py",
+        "angelspec/controller/setup.py",
+        "angelspec/training/trainer.py",
+        "angelspec/ray/train_group.py",
+        "angelspec/controller/training_controller.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/mooncake.md",
+        "business/domain-models/inference-io.md"
+      ]
+    },
+    {
+      "page": "business/wf-hidden-state-generation.md",
+      "sourcePaths": [
+        "angelspec/controller/inference_manager.py",
+        "angelspec/inference/online_dump.py",
+        "angelspec/controller/training_controller.py",
+        "angelspec/inference/engine/mooncake_hidden_states_connector.py",
+        "angelspec/inference/factory.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/mooncake.md",
+        "business/domain-models/inference-io.md"
+      ]
+    },
+    {
+      "page": "business/wf-online-eval.md",
+      "sourcePaths": [
+        "angelspec/controller/online_eval.py",
+        "angelspec/inference/engine/eval_engine.py",
+        "angelspec/controller/eval.py",
+        "angelspec/controller/loop.py",
+        "angelspec/config/train_config.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/domain-models/config-model.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "business/wf-offline-distillation.md",
+      "sourcePaths": [
+        "angelspec/data/offline.py",
+        "angelspec/offline_entry.py",
+        "angelspec/inference/online_dump.py",
+        "angelspec/data/dataset.py",
+        "angelspec/controller/loop.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/domain-models/inference-io.md",
+        "integrations/downstream/mooncake.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "angelspec/config/train_config.py",
+        "angelspec/utils/types.py",
+        "angelspec/models/target/eagle3_target_model.py",
+        "angelspec/data/offline.py"
+      ],
+      "dependsOn": [
+        "business/index.md"
+      ],
+      "usedBy": [
+        "business/domain-models/config-model.md",
+        "business/domain-models/inference-io.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/config-model.md",
+      "sourcePaths": [
+        "angelspec/config/train_config.py",
+        "angelspec/config/inference_config.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/config/eval_config.py",
+        "configs/default.yaml"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/inference-io.md",
+      "sourcePaths": [
+        "angelspec/utils/types.py",
+        "angelspec/controller/inference_manager.py",
+        "angelspec/models/target/eagle3_target_model.py",
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/inference/engine/sgl_engine.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "business/wf-hidden-state-generation.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "angelspec/train_entry.py",
+        "angelspec/offline_entry.py",
+        "angelspec/config/train_config.py",
+        "pyproject.toml",
+        "examples/qwen3-8b-dfly/run.sh"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "contracts/api/cli-and-plugins.md",
+      "sourcePaths": [
+        "angelspec/offline_entry.py",
+        "angelspec/utils/train_dump.py",
+        "scripts/ops/cluster.sh",
+        "tools/online_dump_bench.py",
+        "angelspec/inference/engine/vllm_runtime_patch.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "contracts/api/config-schema.md",
+      "sourcePaths": [
+        "angelspec/config/train_config.py",
+        "configs/default.yaml",
+        "angelspec/config/inference_config.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/config/eval_config.py",
+        "examples/qwen3-8b-dfly/run.sh"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "business/domain-models/config-model.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "angelspec/inference/factory.py",
+        "angelspec/inference/online_dump.py",
+        "angelspec/controller/inference_manager.py",
+        "angelspec/transfer/mooncake/eagle_store.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/models/draft/auto.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "angelspec/utils/env.py",
+        "angelspec/config/mooncake_config.py",
+        "angelspec/utils/logging.py",
+        "scripts/ops/cluster.env.example",
+        "angelspec/transfer/mooncake/store.py",
+        "angelspec/inference/engine/sgl_engine.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "pyproject.toml",
+        "Makefile",
+        "conftest.py",
+        "tools/run_all_tests.sh",
+        ".github/workflows/lint.yml",
+        ".pre-commit-config.yaml",
+        "examples/qwen3-8b-dfly/run.sh"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "scripts/ops/cluster.sh",
+        "scripts/ops/cluster.env.example",
+        "examples/qwen3-8b-dfly/run.sh",
+        "angelspec/transfer/mooncake/utils.py",
+        "angelspec/config/train_config.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "architecture/controller-orchestrator.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "angelspec/controller/inference_manager.py",
+        "angelspec/controller/training_controller.py",
+        "angelspec/utils/logging.py",
+        "angelspec/utils/metrics.py",
+        "angelspec/controller/loop.py",
+        "angelspec/inference/online_dump.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "angelspec/models/draft/auto.py",
+        "angelspec/data/offline.py",
+        "angelspec/inference/engine/vllm_runtime_patch.py",
+        "angelspec/config/train_config.py",
+        "angelspec/models/draft/llama3_eagle.py",
+        "angelspec/config/inference_config.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/boundary.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": []
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "maxDuplicateJaccard": 0.15,
+    "pathLineRefsChecked": 1370,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
